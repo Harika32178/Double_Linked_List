@@ -1,0 +1,7 @@
+echo "# Double_Linked_List" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Harika32178/Double_Linked_List.git
+git push -u origin main
